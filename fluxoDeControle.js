@@ -254,7 +254,6 @@ function exercicio15() {
 }
 
 //16 - Classificar nota do aluno
-
 function exercicio16() {
     const nota = 8;
 
@@ -264,7 +263,6 @@ function exercicio16() {
 }
 
 //17 - Tabuada de um número
-
 function exercicio17() {
     const n = 5;
 
@@ -274,7 +272,6 @@ function exercicio17() {
 }
 
 //18 - Contar elementos numéricos em um array misto
-
 function exercicio18() {
     const lista = [1, "oi", true, 7, 9, "js"];
     let contador = 0;
@@ -289,7 +286,6 @@ function exercicio18() {
 }
 
 //19 - Verificar se uma palavra é palíndromo
-
 function exercicio19() {
     const palavra = "arara";
 
@@ -303,7 +299,6 @@ function exercicio19() {
 }
 
 //20 - Menu interativo com switch e while
-
 function exercicio20() {
     let op = 3;
 
